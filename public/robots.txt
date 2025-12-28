@@ -1,0 +1,12 @@
+# Robots.txt for Dokimazo Technology
+# https://dokimazotech.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://dokimazotech.com/sitemap.xml
+
+# Disallow admin or private paths (add as needed)
+# Disallow: /admin/
+# Disallow: /private/
